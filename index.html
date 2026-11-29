@@ -1,388 +1,51 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Computer Science ePortfolio showcasing software engineering, algorithms, and database development.">
-    <title>Haseeb Rehman | Computer Science Portfolio</title>
-
-    <style>
-        :root {
-            --navy: #0f172a;
-            --blue: #2563eb;
-            --light: #f8fafc;
-            --text: #334155;
-            --border: #e2e8f0;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            margin: 0;
-            font-family: "Segoe UI", Arial, sans-serif;
-            line-height: 1.7;
-            color: var(--text);
-            background: var(--light);
-        }
-
-        .container {
-            width: min(1100px, 92%);
-            margin: auto;
-        }
-
-        header {
-            background: var(--navy);
-            color: white;
-            padding: 18px 0;
-        }
-
-        .nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .brand {
-            font-weight: 700;
-            font-size: 1.15rem;
-        }
-
-        nav {
-            display: flex;
-            gap: 18px;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            color: #e2e8f0;
-            text-decoration: none;
-            font-size: 0.9rem;
-        }
-
-        nav a:hover {
-            color: white;
-            text-decoration: underline;
-        }
-
-        a:focus-visible {
-            outline: 3px solid #f59e0b;
-            outline-offset: 4px;
-        }
-
-        .hero {
-            background: linear-gradient(135deg, #0f172a, #1e40af);
-            color: white;
-            padding: 90px 0;
-        }
-
-        .hero h1 {
-            font-size: clamp(2.2rem, 5vw, 3.5rem);
-            margin: 0 0 12px;
-            line-height: 1.2;
-        }
-
-        .hero p {
-            max-width: 710px;
-            font-size: 1.1rem;
-            color: #e2e8f0;
-        }
-
-        .eyebrow {
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            color: #bfdbfe;
-        }
-
-        .button {
-            display: inline-block;
-            margin-top: 18px;
-            padding: 12px 24px;
-            background: white;
-            color: #1e3a8a;
-            border-radius: 7px;
-            text-decoration: none;
-            font-weight: 700;
-        }
-
-        .button:hover {
-            background: #dbeafe;
-        }
-
-        section {
-            padding: 55px 0;
-            scroll-margin-top: 20px;
-        }
-
-        h2 {
-            font-size: 1.9rem;
-            color: var(--navy);
-            margin: 0 0 15px;
-        }
-
-        h3 {
-            color: var(--navy);
-            margin-top: 0;
-        }
-
-        .section-intro {
-            max-width: 760px;
-            margin-bottom: 28px;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .card {
-            background: white;
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 26px;
-            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
-        }
-
-        .card p {
-            margin-bottom: 0;
-        }
-
-        .tag {
-            display: inline-block;
-            background: #e0e7ff;
-            color: #3730a3;
-            padding: 4px 10px;
-            border-radius: 5px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            margin-bottom: 15px;
-        }
-
-        .featured {
-            background: #eff6ff;
-            border-top: 1px solid #dbeafe;
-            border-bottom: 1px solid #dbeafe;
-        }
-
-        .panel {
-            background: white;
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 28px;
-        }
-
-        footer {
-            background: var(--navy);
-            color: #cbd5e1;
-            padding: 28px 0;
-            text-align: center;
-        }
-
-        footer a {
-            color: white;
-        }
-
-        @media (max-width: 800px) {
-            .grid {
-                grid-template-columns: 1fr;
-            }
-
-            .hero {
-                padding: 65px 0;
-            }
-
-            nav {
-                gap: 12px;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-        }
-    </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Haseeb Rehman’s SNHU CS-499 Computer Science ePortfolio: professional self-assessment, code review, and tested software engineering, algorithms, and database enhancements.">
+<title>Haseeb Rehman | CS-499 Computer Science ePortfolio</title>
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
-    <header>
-        <div class="container nav">
-            <div class="brand">HR | Computer Science</div>
-            <nav aria-label="Main navigation">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#enhancements">Enhancements</a>
-                <a href="#code-review">Code Review</a>
-                <a href="#self-assessment">Self-Assessment</a>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-
-        <div class="hero" id="home">
-            <div class="container">
-                <div class="eyebrow">CS 499 | Computer Science Capstone</div>
-                <h1>Haseeb Rehman</h1>
-                <p>
-                    Software Developer | Enterprise Applications |
-                    Full-Stack Development
-                </p>
-                <p>
-                    Welcome to my computer science ePortfolio.
-                    This portfolio highlights my technical development,
-                    problem-solving abilities, and approach to building
-                    maintainable, secure software solutions.
-                </p>
-                <a class="button" href="#enhancements">
-                    Explore My Work
-                </a>
-            </div>
-        </div>
-
-        <section id="about">
-            <div class="container">
-                <h2>About Me</h2>
-                <p class="section-intro">
-                    I am a computer science student at Southern New Hampshire
-                    University and a professional ServiceNow developer
-                    with experience in enterprise application development,
-                    database design, system integrations, and technical
-                    solution development.
-                </p>
-                <p>
-                    My professional goal is to continue developing toward
-                    solution and platform architecture. This ePortfolio
-                    demonstrates how I apply computer science principles
-                    across application design, algorithms, databases,
-                    and security.
-                </p>
-            </div>
-        </section>
-
-        <section class="featured" id="project">
-            <div class="container">
-                <h2>Featured Project: Travlr Getaways</h2>
-                <div class="panel">
-                    <span class="tag">CS 465 | Full-Stack Development</span>
-                    <h3>Travel Management Application</h3>
-                    <p>
-                        Travlr Getaways is a full-stack web application
-                        built using MongoDB, Express, Angular, and Node.js.
-                        It includes a customer-facing travel website,
-                        an administrative application, REST APIs,
-                        database operations, and JWT authentication.
-                    </p>
-                    <p>
-                        For CS 499, I am using this application as the
-                        foundation for three planned enhancements.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section id="enhancements">
-            <div class="container">
-                <h2>Capstone Enhancements</h2>
-                <p class="section-intro">
-                    The CS 499 capstone focuses on improving an existing
-                    software artifact in three key areas of computer science.
-                    Each enhancement will include the original implementation,
-                    updated source code, and a technical narrative.
-                </p>
-
-                <div class="grid">
-
-                    <article class="card">
-                        <span class="tag">Enhancement One</span>
-                        <h3>Software Design & Engineering</h3>
-                        <p>
-                            Planned improvements include application
-                            architecture, reusable service components,
-                            input validation, error handling,
-                            and automated testing.
-                        </p>
-                    </article>
-
-                    <article class="card">
-                        <span class="tag">Enhancement Two</span>
-                        <h3>Algorithms & Data Structures</h3>
-                        <p>
-                            A planned trip recommendation feature
-                            will demonstrate weighted scoring,
-                            heap-based priority queues,
-                            and algorithmic efficiency.
-                        </p>
-                    </article>
-
-                    <article class="card">
-                        <span class="tag">Enhancement Three</span>
-                        <h3>Databases</h3>
-                        <p>
-                            Planned MongoDB enhancements include
-                            schema validation, query optimization,
-                            indexing, and improved data retrieval.
-                        </p>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <section id="code-review" class="featured">
-            <div class="container">
-                <h2>Code Review</h2>
-                <div class="panel">
-                    <p>
-                        This section will contain my capstone code review,
-                        including analysis of the original Travlr application,
-                        existing limitations, and the planned enhancements.
-                    </p>
-                    <p><strong>Status:</strong> In progress</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="self-assessment">
-            <div class="container">
-                <h2>Professional Self-Assessment</h2>
-                <div class="panel">
-                    <p>
-                        My professional self-assessment will describe
-                        my development throughout the Computer Science
-                        program, connect my technical skills to the
-                        five course outcomes, and explain how the
-                        completed artifacts support my career goals.
-                    </p>
-                    <p><strong>Status:</strong> In progress</p>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>Computer Science ePortfolio | CS 499</p>
-            <p>
-                <a href="https://github.com/hurehman12">
-                    View GitHub Profile
-                </a>
-            </p>
-        </div>
-    </footer>
-
-</body>
-</html>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header><div class="container nav"><div class="brand"><a href="index.html">HR | Computer Science</a></div>
+<nav aria-label="Main navigation"><a href="#self-assessment">Self-Assessment</a><a href="#code-review">Code Review</a><a href="#enhancements">Enhancements</a><a href="#about">About</a></nav>
+</div></header>
+<main id="main">
+<div class="hero" id="home"><div class="container"><div class="eyebrow">Southern New Hampshire University · CS-499 Capstone</div>
+<h1>Haseeb Rehman</h1><p>ServiceNow Developer Lead · Enterprise Applications · Full-Stack Development</p>
+<p>This portfolio connects my computer science education, professional experience, and three tested improvements to a full-stack travel application. It documents my decisions, trade-offs, and growth as an engineer.</p>
+<div class="cta-row"><a class="button" href="#self-assessment">Read Self-Assessment</a><a class="button secondary" href="#enhancements">Explore Enhancements</a></div>
+</div></div>
+<section id="self-assessment"><div class="container"><div class="eyebrow dark">Introduction</div><h2>Professional Self-Assessment</h2>
+<div class="panel body-copy">
+<p>Completing the Computer Science program at Southern New Hampshire University has helped me connect formal computing principles with the practical challenges I encounter in enterprise software development. My career began outside traditional software engineering, including service in the United States Marine Corps, where accountability, teamwork, and communicating under pressure were central responsibilities. I later moved into development and now work as a ServiceNow Developer Lead. That progression shaped my approach to technology: a working feature is valuable, but a reliable, secure, and maintainable solution is what creates lasting value for its users.</p>
+<p>Throughout the program, I have strengthened my ability to turn requirements into designs and designs into working systems. Full-stack coursework gave me experience connecting user interfaces, APIs, application logic, and persistent data using technologies such as Angular, Express, Node.js, and MongoDB. I also learned why testing and documentation must accompany implementation. In my professional work, I apply related practices to configuration management databases, network inventory data, platform integrations, and the coordination of development activities. Those responsibilities require me to consider how a change to one data model or interface can affect the rest of a system.</p>
+<h3>Collaboration, Communication, and Decision-Making</h3>
+<p>Working with developers and stakeholders has taught me that solving a technical problem is only one part of engineering. I have helped guide other developers through ServiceNow and CMDB concepts, translate operational needs into implementation work, and explain technical trade-offs to people with different levels of experience. The CS-499 code review reinforced how important it is to communicate both what existing code does and why a proposed improvement matters. My written enhancement narratives and the organization of this portfolio are intended to make technical decisions understandable to peers, managers, and prospective employers—not just the person who wrote the code.</p>
+<h3>Problem-Solving, Algorithms, and Engineering</h3>
+<p>My work in CS-499 demonstrates that I can evaluate alternatives rather than choosing the first solution that appears to work. For the trip recommendation feature, I built a weighted scoring algorithm and a custom min-heap to retain the five highest-scoring travel packages. I compared this top-k approach with full sorting, verified that both returned the same recommendations, and measured their performance across controlled datasets. On the database side, I designed MongoDB aggregation reports and examined the difference between collection scans and indexed queries. Those experiments strengthened my understanding of complexity, scalability, and the need to interpret benchmarks in context.</p>
+<h3>Security and Responsible Implementation</h3>
+<p>Security is a design requirement, not a final cosmetic check. In the first enhancement, I separated authentication from authorization by implementing Administrator and Editor permissions for the Travlr application. I enforced those permissions in the Express API instead of relying only on hidden buttons in Angular. In the database enhancement, I applied the same principle to reporting: both the route guard and the backend restrict administrative analytics. Direct API tests and regression testing helped me confirm these controls. I intend to carry this validation-first mindset into the enterprise systems I design and maintain.</p>
+<h3>Professional Direction and Portfolio Overview</h3>
+<p>My long-term goal is to become a solution or platform architect. I want to design systems that satisfy operational requirements while remaining understandable, extensible, and secure. Travlr Getaways is one artifact enhanced in three complementary areas: role-based security, algorithmic recommendations, and MongoDB reporting with query optimization. The accompanying code review, source comparisons, tests, benchmarks, and reflective narratives show how I approached each improvement and what I learned. Together they provide evidence of the five computer science program outcomes: collaboration and decision-making; professional communication; algorithms, problem-solving, and design; software engineering and technical implementation; and security mindset.</p>
+</div></div></section>
+<section class="featured" id="code-review"><div class="container"><div class="eyebrow dark">Milestone One</div><h2>Code Review — Original Application</h2>
+<p class="section-intro">Before making the enhancements, I reviewed the original Travlr Getaways architecture and identified opportunities to improve authorization, recommendation logic, and database reporting. This Module Two code review received full credit.</p>
+<div class="panel"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/A8-h89Oo_5w" title="CS-499 Travlr Getaways original code review video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<p class="video-fallback"><a href="https://www.youtube.com/watch?v=A8-h89Oo_5w" target="_blank" rel="noopener noreferrer">Watch the code review on YouTube</a> if the embedded player is unavailable.</p>
+<p class="smallprint">The recording analyzes the original code before the three capstone enhancements. It is preserved as evidence of the initial design and improvement plan.</p>
+</div></div></section>
+<section id="enhancements"><div class="container"><div class="eyebrow dark">CS-499 Technical Artifacts</div><h2>Three Enhancements, One Full-Stack Application</h2>
+<p class="section-intro">Each enhancement includes a directly readable reflection, measurable evidence, and links to the original and enhanced source. All three are successive improvements to the same Travlr Getaways project.</p>
+<div class="grid">
+<article class="card"><span class="tag">Enhancement One</span><h3>Software Design &amp; Engineering</h3><p>Implemented role-based access control (RBAC) using Administrator and Editor permissions enforced by Express middleware and reflected in the Angular interface.</p><p><strong>Evidence:</strong> Six automated security tests passed.</p><div class="card-links"><a href="enhancement-one.html">Read narrative and evidence</a><a href="https://github.com/hurehman12/cs465-fullstack/tree/cs499-enhancement1-rbac">Enhanced source</a></div></article>
+<article class="card"><span class="tag">Enhancement Two</span><h3>Algorithms &amp; Data Structures</h3><p>Designed a weighted trip recommendation system using a custom min-heap priority queue to select five matches efficiently.</p><p><strong>Evidence:</strong> Twelve automated tests; min-heap 2.22× faster than full sorting in a 50,000-trip benchmark.</p><div class="card-links"><a href="enhancement-two.html">Read narrative and evidence</a><a href="https://github.com/hurehman12/cs465-fullstack/tree/cs499-enhancement2-recommendations">Enhanced source</a></div></article>
+<article class="card"><span class="tag">Enhancement Three</span><h3>Databases</h3><p>Built MongoDB aggregation reports, an Administrator-only analytics page, and an index for selective resort lookups.</p><p><strong>Evidence:</strong> Nine database tests; 50,000 versus 1,000 documents examined in an isolated indexing benchmark.</p><div class="card-links"><a href="enhancement-three.html">Read narrative and evidence</a><a href="https://github.com/hurehman12/cs465-fullstack/tree/cs499-enhancement3-database-reporting">Enhanced source</a></div></article>
+</div>
+<div class="callout"><p><strong>Compare before and after:</strong> <a href="https://github.com/hurehman12/cs465-fullstack/tree/module7">Original CS-465 artifact</a> · <a href="https://github.com/hurehman12/cs465-fullstack/tree/cs499-enhancement3-database-reporting">Final enhanced artifact</a>. The source repository contains the complete MEAN-stack implementation; GitHub Pages itself is a static presentation and does not run the local MongoDB backend.</p></div>
+</div></section>
+<section class="featured" id="about"><div class="container"><h2>About the Project</h2><div class="panel body-copy"><p><strong>Travlr Getaways</strong> originated in CS-465: Full Stack Development I. It includes a Handlebars customer website, an Angular administrative interface, REST APIs in Express/Node.js, MongoDB persistence through Mongoose, and JWT-based authentication.</p><p>For CS-499, I intentionally enhanced this same artifact in three categories so reviewers can follow how architectural, algorithmic, and database changes accumulate in a working application. The project pages explain what changed, how I tested it, and the limitations that remain.</p><div class="resource-links"><a href="https://github.com/hurehman12/cs465-fullstack/tree/module7">Original source code</a><a href="https://github.com/hurehman12/cs465-fullstack/tree/cs499-enhancement3-database-reporting">Final enhanced source code</a><a href="https://github.com/hurehman12">GitHub profile</a></div></div></div></section>
+</main>
+<footer><div class="container"><p>CS-499 Computer Science ePortfolio · Haseeb Rehman</p><div class="footer-nav"><a href="#self-assessment">Self-Assessment</a><a href="#code-review">Code Review</a><a href="#enhancements">Enhancements</a></div><p class="smallprint" style="color:#cbd5e1">I used ChatGPT to help organize and revise portfolio content; technical claims are based on reviewed source code and recorded test results.</p></div></footer>
+</body></html>
