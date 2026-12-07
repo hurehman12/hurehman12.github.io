@@ -421,3 +421,52 @@ html[data-theme=light] .source-row>a{color:#314f9f}
 .hero-visual>.product-window{grid-column:1/-1;justify-self:center}
 .hero-visual>.floating-tag{position:static;z-index:4;animation:none;transform:none;justify-self:stretch;text-align:center;white-space:normal}
 @media(max-width:680px){.hero-visual>.floating-tag{display:block}}
+
+
+/* Curated self-assessment overview + expandable narrative */
+.assessment-v2-panel{
+  position:relative;isolation:isolate;overflow:hidden;
+  border:1px solid #38415b;border-radius:27px;
+  padding:clamp(27px,4.6vw,64px);
+  background:radial-gradient(ellipse at 94% 4%,rgba(113,97,222,.21),transparent 45%),linear-gradient(150deg,#151c2f 0%,#0d1422 100%);
+  color:#f5f7fd;box-shadow:0 25px 75px rgba(17,27,50,.13)
+}
+.assessment-v2-panel:before{content:"";position:absolute;width:310px;height:310px;right:-185px;top:140px;background:radial-gradient(circle,rgba(75,219,194,.14),transparent 70%);pointer-events:none;z-index:-1}
+.assessment-v2-eyebrow{display:inline-flex;align-items:center;gap:10px;color:#9fe4d9;font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+.assessment-v2-eyebrow:before{content:"";width:22px;height:1px;background:#9fe4d9}
+.assessment-v2-headline{max-width:890px;font-size:clamp(27px,3.8vw,47px);font-weight:700;line-height:1.17;letter-spacing:-.055em;margin:23px 0}
+.assessment-v2-intro{font-size:clamp(14px,1.4vw,18px);line-height:1.8;color:#b8c7dd;max-width:850px;margin:0}
+.assessment-v2-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:36px 0 33px}
+.assessment-v2-card{padding:26px 20px 23px;border:1px solid #38445b;border-radius:17px;background:rgba(244,248,255,.055);min-width:0}
+.assessment-v2-card .card-index{font-size:10px;font-weight:800;letter-spacing:1.9px;color:#9fe4d9}
+.assessment-v2-card:nth-child(2) .card-index{color:#bcaeff}
+.assessment-v2-card:nth-child(3) .card-index{color:#f0c6e7}
+.assessment-v2-card:nth-child(4) .card-index{color:#a1caff}
+.assessment-v2-card h3{font-size:20px;line-height:1.23;letter-spacing:-.035em;color:#fff;margin:19px 0 12px}
+.assessment-v2-card p{font-size:13px;line-height:1.72;color:#b5c1d4;margin:0}
+.assessment-v2-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+.assessment-v2-expand,.assessment-v2-download{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  min-height:50px;padding:13px 22px;border-radius:11px;
+  font-size:13px;font-weight:750;line-height:1.2;text-decoration:none;
+  transition:transform .2s ease,background .2s ease,border-color .2s ease
+}
+.assessment-v2-expand{color:#12192b;background:#b1ffe8;border:1px solid #b1ffe8}
+.assessment-v2-download{color:#eff5ff;background:rgba(255,255,255,.055);border:1px solid #55627c}
+.assessment-v2-expand:hover,.assessment-v2-download:hover{transform:translateY(-2px)}
+.assessment-v2-expand:hover{background:#d0fff1}
+.assessment-v2-download:hover{background:rgba(255,255,255,.12);border-color:#a0b0cc}
+.assessment-v2-expand svg,.assessment-v2-download svg{height:16px;width:16px;flex:none}
+.assessment-v2-expand[aria-expanded=true] .assessment-v2-chevron{transform:rotate(180deg)}
+.assessment-v2-chevron{transition:transform .22s ease}
+.assessment-v2-helper{font-size:11px;color:#8f9eb8;margin:14px 0 0}
+.assessment-v2-full{margin-top:32px;padding:clamp(21px,3.5vw,45px);border-radius:19px;border:1px solid #35435a;background:rgba(1,7,18,.31);max-width:100%;scroll-margin-top:94px}
+.assessment-v2-full h3{font-size:clamp(25px,3.2vw,38px);letter-spacing:-.05em;line-height:1.24;color:#fff;margin:0 0 10px}
+.assessment-v2-full .assessment-v2-byline{font-size:12px;color:#a8c3d7;margin:0 0 31px}
+.assessment-v2-full h4{font-size:19px;color:#f4f7ff;letter-spacing:-.02em;margin:35px 0 14px}
+.assessment-v2-full p{font-size:15px;line-height:1.91;color:#c3ccdc;margin:0 0 22px;max-width:940px}
+.assessment-v2-full .assessment-v2-note{border-top:1px solid #37455c;margin-top:38px;padding-top:22px}
+.assessment-v2-full .assessment-v2-note h4{font-size:13px;margin:0 0 10px;color:#a6dfd4}
+.assessment-v2-full .assessment-v2-note p{font-size:12px;color:#95a3ba;margin:0}
+@media(max-width:1090px){.assessment-v2-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.assessment-v2-grid{grid-template-columns:1fr;gap:11px;margin:27px 0}.assessment-v2-card{padding:20px}.assessment-v2-card h3{font-size:19px;margin:10px 0 8px}.assessment-v2-panel{border-radius:20px}.assessment-v2-actions{align-items:stretch;flex-direction:column}.assessment-v2-expand,.assessment-v2-download{width:100%}}
