@@ -470,3 +470,17 @@ html[data-theme=light] .source-row>a{color:#314f9f}
 .assessment-v2-full .assessment-v2-note p{font-size:12px;color:#95a3ba;margin:0}
 @media(max-width:1090px){.assessment-v2-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.assessment-v2-grid{grid-template-columns:1fr;gap:11px;margin:27px 0}.assessment-v2-card{padding:20px}.assessment-v2-card h3{font-size:19px;margin:10px 0 8px}.assessment-v2-panel{border-radius:20px}.assessment-v2-actions{align-items:stretch;flex-direction:column}.assessment-v2-expand,.assessment-v2-download{width:100%}}
+
+
+/* Accessible expanded assessment behavior and responsive full-width reading area. */
+.assessment-v2-actions{align-items:flex-start}
+.assessment-v2-disclosure{min-width:0;flex:0 1 auto}
+.assessment-v2-disclosure>summary{list-style:none}
+.assessment-v2-disclosure>summary::-webkit-details-marker{display:none}
+.assessment-v2-disclosure[open]{flex:1 0 100%;order:2}
+.assessment-v2-disclosure[open] .assessment-v2-full{width:100%}
+.assessment-v2-download{order:1}
+@media(max-width:620px){
+ .assessment-v2-disclosure{width:100%}
+ .assessment-v2-disclosure[open]{order:2}
+}
