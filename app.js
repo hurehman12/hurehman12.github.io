@@ -41,24 +41,6 @@
     revealElements.forEach(el => revealObserver.observe(el));
   }
 
-  // Toggle the portfolio's alternate, brighter reading palette.
-  const themeToggle = $('.theme-toggle');
-  try {
-    const theme = window.localStorage.getItem('cs499-portfolio-theme');
-    if (theme === 'light') document.documentElement.dataset.theme = 'light';
-  } catch (_) { /* Optional preference storage unavailable. */ }
-  function updateThemeLabel() {
-    const light = document.documentElement.dataset.theme === 'light';
-    if (themeToggle) themeToggle.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
-  }
-  updateThemeLabel();
-  themeToggle?.addEventListener('click', () => {
-    const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
-    document.documentElement.dataset.theme = next;
-    updateThemeLabel();
-    try { window.localStorage.setItem('cs499-portfolio-theme', next); } catch (_) {}
-  });
-
   // Small-screen navigation menu.
   const mobileButton = $('.mobile-menu-toggle');
   const mobileNav = $('#mobile-nav');
